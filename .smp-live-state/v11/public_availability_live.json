@@ -1,29 +1,29 @@
 {
-  "origin_kst": "2026-12-01T23:00:00+09:00",
+  "origin_kst": "2026-12-02T23:00:00+09:00",
   "results": [
     {
       "horizon_days": 1,
-      "target_date": "2026-12-02",
-      "checked_at_kst": "2026-12-01T13:16:55.867222+09:00",
-      "checked_at_utc": "2026-12-01T04:16:55.867222+00:00",
-      "status": "not_observed_on_this_page",
+      "target_date": "2026-12-03",
+      "checked_at_kst": "2026-12-02T21:00:59.843786+09:00",
+      "checked_at_utc": "2026-12-02T12:00:59.843786+00:00",
+      "status": "official_available",
       "attempts": 1,
       "before_origin": true
     },
     {
       "horizon_days": 2,
-      "target_date": "2026-12-03",
-      "checked_at_kst": "2026-12-01T13:16:57.217273+09:00",
-      "checked_at_utc": "2026-12-01T04:16:57.217273+00:00",
+      "target_date": "2026-12-04",
+      "checked_at_kst": "2026-12-02T21:01:01.109190+09:00",
+      "checked_at_utc": "2026-12-02T12:01:01.109190+00:00",
       "status": "not_observed_on_this_page",
       "attempts": 1,
       "before_origin": true
     },
     {
       "horizon_days": 3,
-      "target_date": "2026-12-04",
-      "checked_at_kst": "2026-12-01T13:16:58.917353+09:00",
-      "checked_at_utc": "2026-12-01T04:16:58.917353+00:00",
+      "target_date": "2026-12-05",
+      "checked_at_kst": "2026-12-02T21:01:02.355894+09:00",
+      "checked_at_utc": "2026-12-02T12:01:02.355894+00:00",
       "status": "not_observed_on_this_page",
       "attempts": 1,
       "before_origin": true
