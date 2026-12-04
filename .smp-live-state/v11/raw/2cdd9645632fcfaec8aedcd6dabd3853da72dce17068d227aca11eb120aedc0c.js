@@ -1,0 +1,539 @@
+
+
+
+
+
+
+
+
+
+
+            var c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27;
+            var count = $("#selCount option:selected").val();
+            var year = "";
+            
+            gridData = [];
+            
+            
+                c1 = textFormmat("115.48",count);
+                c2 = textFormmat("100.82",count);
+                c3 = textFormmat("97.79",count);
+                c4 = textFormmat("97.79",count);
+                c5 = textFormmat("97.79",count);
+                c6 = textFormmat("97.79",count);
+                c7 = textFormmat("97.79",count);
+                c8 = textFormmat("100.82",count);
+                c9 = textFormmat("100.82",count);
+                c10 = textFormmat("99.3",count);
+                c11 = textFormmat("119.26",count);
+                c12 = textFormmat("119.26",count);
+                c13 = textFormmat("119.26",count);
+                c14 = textFormmat("119.26",count);
+                c15 = textFormmat("108.14",count);
+                c16 = textFormmat("108.14",count);
+                c17 = textFormmat("108.14",count);
+                c18 = textFormmat("108.14",count);
+                c19 = textFormmat("108.14",count);
+                c20 = textFormmat("108.14",count);
+                c21 = textFormmat("108.14",count);
+                c22 = textFormmat("98.02",count);
+                c23 = textFormmat("105.74",count);
+                c24 = textFormmat("98.02",count);
+                c25 = textFormmat("119.26",count);
+                c26 = textFormmat("97.79",count);
+                c27 = textFormmat("106.1",count);
+                
+                gridData.push({"Date":"2026/12/05",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15,
+                                "c16":c16,
+                                "c17":c17,
+                                "c18":c18,
+                                "c19":c19,
+                                "c20":c20,
+                                "c21":c21,
+                                "c22":c22,
+                                "c23":c23,
+                                "c24":c24,
+                                "c25":c25,
+                                "c26":c26,
+                                "c27":c27
+                                });
+            
+                c1 = textFormmat("139.12",count);
+                c2 = textFormmat("119.61",count);
+                c3 = textFormmat("102.03",count);
+                c4 = textFormmat("101.02",count);
+                c5 = textFormmat("102.03",count);
+                c6 = textFormmat("112.27",count);
+                c7 = textFormmat("121.85",count);
+                c8 = textFormmat("153.89",count);
+                c9 = textFormmat("178.49",count);
+                c10 = textFormmat("179.23",count);
+                c11 = textFormmat("178.48",count);
+                c12 = textFormmat("178.39",count);
+                c13 = textFormmat("119.54",count);
+                c14 = textFormmat("119.54",count);
+                c15 = textFormmat("119.54",count);
+                c16 = textFormmat("107.67",count);
+                c17 = textFormmat("183.87",count);
+                c18 = textFormmat("189.18",count);
+                c19 = textFormmat("189.37",count);
+                c20 = textFormmat("189.56",count);
+                c21 = textFormmat("182.23",count);
+                c22 = textFormmat("147.2",count);
+                c23 = textFormmat("181.54",count);
+                c24 = textFormmat("121.85",count);
+                c25 = textFormmat("189.56",count);
+                c26 = textFormmat("101.02",count);
+                c27 = textFormmat("148.85",count);
+                
+                gridData.push({"Date":"2026/12/04",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15,
+                                "c16":c16,
+                                "c17":c17,
+                                "c18":c18,
+                                "c19":c19,
+                                "c20":c20,
+                                "c21":c21,
+                                "c22":c22,
+                                "c23":c23,
+                                "c24":c24,
+                                "c25":c25,
+                                "c26":c26,
+                                "c27":c27
+                                });
+            
+                c1 = textFormmat("120.9",count);
+                c2 = textFormmat("103.36",count);
+                c3 = textFormmat("102.38",count);
+                c4 = textFormmat("102.38",count);
+                c5 = textFormmat("102.38",count);
+                c6 = textFormmat("102.38",count);
+                c7 = textFormmat("120.9",count);
+                c8 = textFormmat("152.82",count);
+                c9 = textFormmat("190.05",count);
+                c10 = textFormmat("190.71",count);
+                c11 = textFormmat("190.08",count);
+                c12 = textFormmat("179.06",count);
+                c13 = textFormmat("150.11",count);
+                c14 = textFormmat("150.11",count);
+                c15 = textFormmat("150.11",count);
+                c16 = textFormmat("148.37",count);
+                c17 = textFormmat("190.68",count);
+                c18 = textFormmat("190.7",count);
+                c19 = textFormmat("190.19",count);
+                c20 = textFormmat("189.39",count);
+                c21 = textFormmat("181.64",count);
+                c22 = textFormmat("150.11",count);
+                c23 = textFormmat("150.11",count);
+                c24 = textFormmat("120.9",count);
+                c25 = textFormmat("190.71",count);
+                c26 = textFormmat("102.38",count);
+                c27 = textFormmat("153.58",count);
+                
+                gridData.push({"Date":"2026/12/03",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15,
+                                "c16":c16,
+                                "c17":c17,
+                                "c18":c18,
+                                "c19":c19,
+                                "c20":c20,
+                                "c21":c21,
+                                "c22":c22,
+                                "c23":c23,
+                                "c24":c24,
+                                "c25":c25,
+                                "c26":c26,
+                                "c27":c27
+                                });
+            
+                c1 = textFormmat("105.88",count);
+                c2 = textFormmat("99.68",count);
+                c3 = textFormmat("98.67",count);
+                c4 = textFormmat("97.73",count);
+                c5 = textFormmat("98.67",count);
+                c6 = textFormmat("112.27",count);
+                c7 = textFormmat("112.67",count);
+                c8 = textFormmat("171.74",count);
+                c9 = textFormmat("178.61",count);
+                c10 = textFormmat("183.75",count);
+                c11 = textFormmat("183.17",count);
+                c12 = textFormmat("178.8",count);
+                c13 = textFormmat("170.39",count);
+                c14 = textFormmat("170.14",count);
+                c15 = textFormmat("178.79",count);
+                c16 = textFormmat("169.9",count);
+                c17 = textFormmat("170.02",count);
+                c18 = textFormmat("170.39",count);
+                c19 = textFormmat("170.57",count);
+                c20 = textFormmat("170.7",count);
+                c21 = textFormmat("170.7",count);
+                c22 = textFormmat("165.36",count);
+                c23 = textFormmat("169.9",count);
+                c24 = textFormmat("130.35",count);
+                c25 = textFormmat("183.75",count);
+                c26 = textFormmat("97.73",count);
+                c27 = textFormmat("153.21",count);
+                
+                gridData.push({"Date":"2026/12/02",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15,
+                                "c16":c16,
+                                "c17":c17,
+                                "c18":c18,
+                                "c19":c19,
+                                "c20":c20,
+                                "c21":c21,
+                                "c22":c22,
+                                "c23":c23,
+                                "c24":c24,
+                                "c25":c25,
+                                "c26":c26,
+                                "c27":c27
+                                });
+            
+                c1 = textFormmat("105.17",count);
+                c2 = textFormmat("102.17",count);
+                c3 = textFormmat("98.01",count);
+                c4 = textFormmat("92.8",count);
+                c5 = textFormmat("97.62",count);
+                c6 = textFormmat("99.68",count);
+                c7 = textFormmat("112.27",count);
+                c8 = textFormmat("184.31",count);
+                c9 = textFormmat("184.31",count);
+                c10 = textFormmat("184.09",count);
+                c11 = textFormmat("183.88",count);
+                c12 = textFormmat("183.77",count);
+                c13 = textFormmat("90.33",count);
+                c14 = textFormmat("114.95",count);
+                c15 = textFormmat("114.95",count);
+                c16 = textFormmat("114.95",count);
+                c17 = textFormmat("183.5",count);
+                c18 = textFormmat("183.77",count);
+                c19 = textFormmat("184.09",count);
+                c20 = textFormmat("153.42",count);
+                c21 = textFormmat("153.49",count);
+                c22 = textFormmat("152.49",count);
+                c23 = textFormmat("178.22",count);
+                c24 = textFormmat("121.9",count);
+                c25 = textFormmat("184.31",count);
+                c26 = textFormmat("90.33",count);
+                c27 = textFormmat("143.35",count);
+                
+                gridData.push({"Date":"2026/12/01",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15,
+                                "c16":c16,
+                                "c17":c17,
+                                "c18":c18,
+                                "c19":c19,
+                                "c20":c20,
+                                "c21":c21,
+                                "c22":c22,
+                                "c23":c23,
+                                "c24":c24,
+                                "c25":c25,
+                                "c26":c26,
+                                "c27":c27
+                                });
+            
+                c1 = textFormmat("95.98",count);
+                c2 = textFormmat("91.02",count);
+                c3 = textFormmat("90.32",count);
+                c4 = textFormmat("90.32",count);
+                c5 = textFormmat("90.32",count);
+                c6 = textFormmat("90.32",count);
+                c7 = textFormmat("99.3",count);
+                c8 = textFormmat("139.19",count);
+                c9 = textFormmat("189.65",count);
+                c10 = textFormmat("186.44",count);
+                c11 = textFormmat("186.44",count);
+                c12 = textFormmat("186.44",count);
+                c13 = textFormmat("181.25",count);
+                c14 = textFormmat("185.15",count);
+                c15 = textFormmat("181.35",count);
+                c16 = textFormmat("180.87",count);
+                c17 = textFormmat("181.25",count);
+                c18 = textFormmat("181.41",count);
+                c19 = textFormmat("181.25",count);
+                c20 = textFormmat("181.62",count);
+                c21 = textFormmat("181.78",count);
+                c22 = textFormmat("122.35",count);
+                c23 = textFormmat("124.93",count);
+                c24 = textFormmat("109.28",count);
+                c25 = textFormmat("189.65",count);
+                c26 = textFormmat("90.32",count);
+                c27 = textFormmat("150.98",count);
+                
+                gridData.push({"Date":"2026/11/30",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15,
+                                "c16":c16,
+                                "c17":c17,
+                                "c18":c18,
+                                "c19":c19,
+                                "c20":c20,
+                                "c21":c21,
+                                "c22":c22,
+                                "c23":c23,
+                                "c24":c24,
+                                "c25":c25,
+                                "c26":c26,
+                                "c27":c27
+                                });
+            
+                c1 = textFormmat("105.59",count);
+                c2 = textFormmat("105.59",count);
+                c3 = textFormmat("105.59",count);
+                c4 = textFormmat("105.59",count);
+                c5 = textFormmat("114.24",count);
+                c6 = textFormmat("126.01",count);
+                c7 = textFormmat("126.01",count);
+                c8 = textFormmat("126.01",count);
+                c9 = textFormmat("109.05",count);
+                c10 = textFormmat("126.01",count);
+                c11 = textFormmat("126.01",count);
+                c12 = textFormmat("123.02",count);
+                c13 = textFormmat("0",count);
+                c14 = textFormmat("90.93",count);
+                c15 = textFormmat("93.16",count);
+                c16 = textFormmat("125.74",count);
+                c17 = textFormmat("126.01",count);
+                c18 = textFormmat("139.9",count);
+                c19 = textFormmat("139.9",count);
+                c20 = textFormmat("139.9",count);
+                c21 = textFormmat("139.9",count);
+                c22 = textFormmat("139.9",count);
+                c23 = textFormmat("139.9",count);
+                c24 = textFormmat("126.01",count);
+                c25 = textFormmat("139.9",count);
+                c26 = textFormmat("0",count);
+                c27 = textFormmat("118.79",count);
+                
+                gridData.push({"Date":"2026/11/29",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15,
+                                "c16":c16,
+                                "c17":c17,
+                                "c18":c18,
+                                "c19":c19,
+                                "c20":c20,
+                                "c21":c21,
+                                "c22":c22,
+                                "c23":c23,
+                                "c24":c24,
+                                "c25":c25,
+                                "c26":c26,
+                                "c27":c27
+                                });
+            
+                c1 = textFormmat("111.08",count);
+                c2 = textFormmat("102.31",count);
+                c3 = textFormmat("98.24",count);
+                c4 = textFormmat("94.53",count);
+                c5 = textFormmat("94.53",count);
+                c6 = textFormmat("94.53",count);
+                c7 = textFormmat("102.98",count);
+                c8 = textFormmat("109.05",count);
+                c9 = textFormmat("101.64",count);
+                c10 = textFormmat("184.08",count);
+                c11 = textFormmat("189.01",count);
+                c12 = textFormmat("189.01",count);
+                c13 = textFormmat("183.98",count);
+                c14 = textFormmat("189.01",count);
+                c15 = textFormmat("186.87",count);
+                c16 = textFormmat("183.83",count);
+                c17 = textFormmat("125.86",count);
+                c18 = textFormmat("125.86",count);
+                c19 = textFormmat("110.43",count);
+                c20 = textFormmat("110.43",count);
+                c21 = textFormmat("110.43",count);
+                c22 = textFormmat("110.43",count);
+                c23 = textFormmat("110.43",count);
+                c24 = textFormmat("110.43",count);
+                c25 = textFormmat("189.01",count);
+                c26 = textFormmat("94.53",count);
+                c27 = textFormmat("129.91",count);
+                
+                gridData.push({"Date":"2026/11/28",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15,
+                                "c16":c16,
+                                "c17":c17,
+                                "c18":c18,
+                                "c19":c19,
+                                "c20":c20,
+                                "c21":c21,
+                                "c22":c22,
+                                "c23":c23,
+                                "c24":c24,
+                                "c25":c25,
+                                "c26":c26,
+                                "c27":c27
+                                });
+            
+                c1 = textFormmat("103.88",count);
+                c2 = textFormmat("100.9",count);
+                c3 = textFormmat("99.37",count);
+                c4 = textFormmat("99.37",count);
+                c5 = textFormmat("99.37",count);
+                c6 = textFormmat("99.37",count);
+                c7 = textFormmat("113.51",count);
+                c8 = textFormmat("150.05",count);
+                c9 = textFormmat("165.3",count);
+                c10 = textFormmat("158.46",count);
+                c11 = textFormmat("155.25",count);
+                c12 = textFormmat("150.05",count);
+                c13 = textFormmat("120.98",count);
+                c14 = textFormmat("150.89",count);
+                c15 = textFormmat("148.96",count);
+                c16 = textFormmat("150.36",count);
+                c17 = textFormmat("150.05",count);
+                c18 = textFormmat("150.73",count);
+                c19 = textFormmat("150.05",count);
+                c20 = textFormmat("150.54",count);
+                c21 = textFormmat("150.05",count);
+                c22 = textFormmat("139.23",count);
+                c23 = textFormmat("111.98",count);
+                c24 = textFormmat("109.28",count);
+                c25 = textFormmat("165.3",count);
+                c26 = textFormmat("99.37",count);
+                c27 = textFormmat("133.8",count);
+                
+                gridData.push({"Date":"2026/11/27",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15,
+                                "c16":c16,
+                                "c17":c17,
+                                "c18":c18,
+                                "c19":c19,
+                                "c20":c20,
+                                "c21":c21,
+                                "c22":c22,
+                                "c23":c23,
+                                "c24":c24,
+                                "c25":c25,
+                                "c26":c26,
+                                "c27":c27
+                                });
+            
