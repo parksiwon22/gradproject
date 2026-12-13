@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T06:48:31.120430+00:00",
+  "at": "2026-12-13T05:24:44.928092+00:00",
   "failures": [],
   "coverage": [
     {
@@ -38,11 +38,11 @@
     {
       "market": "land",
       "year": 2026,
-      "hours": 8304,
-      "days": 346,
+      "hours": 8328,
+      "days": 347,
       "expected_full_year": 8760,
       "missing_between_endpoints": 0,
-      "latest": "2026-12-12T23:00:00+09:00",
+      "latest": "2026-12-13T23:00:00+09:00",
       "exogenous_status": "SMP-only",
       "publication_time": "unknown; first_seen is current collection time"
     }
