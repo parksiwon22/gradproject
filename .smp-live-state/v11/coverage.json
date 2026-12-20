@@ -35,11 +35,11 @@
   {
     "market": "land",
     "year": 2026,
-    "hours": 8496,
-    "days": 354,
+    "hours": 8520,
+    "days": 355,
     "expected_full_year": 8760,
     "missing_between_endpoints": 0,
-    "latest": "2026-12-20T23:00:00+09:00",
+    "latest": "2026-12-21T23:00:00+09:00",
     "exogenous_status": "SMP-only",
     "publication_time": "unknown; first_seen is current collection time"
   }
