@@ -42,5 +42,16 @@
     "latest": "2026-12-31T23:00:00+09:00",
     "exogenous_status": "SMP-only",
     "publication_time": "unknown; first_seen is current collection time"
+  },
+  {
+    "market": "land",
+    "year": 2027,
+    "hours": 24,
+    "days": 1,
+    "expected_full_year": 8760,
+    "missing_between_endpoints": 0,
+    "latest": "2027-01-01T23:00:00+09:00",
+    "exogenous_status": "SMP-only",
+    "publication_time": "unknown; first_seen is current collection time"
   }
 ]
